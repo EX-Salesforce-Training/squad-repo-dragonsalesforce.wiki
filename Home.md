@@ -1,7 +1,8 @@
 Welcome to the squad-repo-dragonsalesforce wiki!
 
 Todd
-Used Git. Followed Trailhead. Main issue was skipped a step when initializing and had a "master error". Got it fixed and went smoothly there. 
+Used Git. Followed Trailhead. Main issue was skipped a step when initializing and had a "master error". 
+Got it fixed and went smoothly there. 
 Did questions first. Did the follow along for github after Harvey said we had more time.
 
 Nick
