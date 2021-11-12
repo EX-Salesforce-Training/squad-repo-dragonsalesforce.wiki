@@ -4,7 +4,7 @@ Completed wireframe, worked on aboutme, worked on project 0 web page. Still need
 Needs to update wireframe, features aren’t appearing as they need to. Still needs to finish froggy css level 24
 # **Max:**
 Completed html assignment, finished his wireframe, worked on the lightning web trailhub.
-# **Todd: **
+# Todd: 
 Finished froggy, wireframe, and first module of the lightning web trailhub. Has not started the actual web page.
 # **Andrew:**
  Finished froggy, finished wireframe, but wants to add more elements and refine the appearance. Has not started the lightning web trailhub.
