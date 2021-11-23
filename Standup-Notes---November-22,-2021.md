@@ -1,7 +1,7 @@
 # **Elizabeth:**
 Working on the formula trailhead and Project 0 part 2, having trouble getting formulas to work.
 
-# **Todd: **
+# Todd: 
 Did more trailheads that had be posted in the discord. Skipped beginner formulas and did advanced formulas. Need to go back and do beginner formulas.
 
 # **Andrew:**
