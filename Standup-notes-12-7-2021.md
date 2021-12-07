@@ -7,3 +7,5 @@
 ### Nick - Presented, and today is doing Apex.
 
 ### Todd - Presented and today is learning apex. 
+
+### Max - Presented and submitted the video. Created a playground to start working on Apex. Has to reach out to email to figure out what's happening about an email they sent him yesterday. Learning Apex today.
