@@ -4,8 +4,8 @@ Worked on trailheads over the weekend to catch up on apex, created a new org bus
 # **Todd:**
 Studied apex trailheads, has not started p1 yet.
 
-#Elizabeth:
+# Elizabeth:
 Hasn't started work on p1. Has been studying apex trailheads
 
-#Nick
+# Nick
 Catching up on apex trailheads, still need to get started on p1.
